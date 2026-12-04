@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/herdr-claude-resume.sh", "timeout": 5 }]
+      }
+    ]
+  }
+}

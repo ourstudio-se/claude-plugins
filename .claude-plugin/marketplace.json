@@ -8,6 +8,11 @@
       "name": "team-memory",
       "source": "./plugins/team-memory",
       "description": "Shared Claude Code memory for a team, stored in a git repo"
+    },
+    {
+      "name": "herdr-resume",
+      "source": "./plugins/herdr-resume",
+      "description": "Brings Claude Code sessions in Herdr back after a reboot or crash, with claude --resume"
     }
   ]
 }

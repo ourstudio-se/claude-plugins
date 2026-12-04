@@ -33,4 +33,4 @@ jobs:
           jq --version
 
       - name: Run tests
-        run: tests/bats/bin/bats tests/team-memory
+        run: tests/bats/bin/bats tests/team-memory tests/herdr-resume
