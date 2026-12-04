@@ -1,0 +1,10 @@
+{
+  "name": "herdr-resume",
+  "version": "0.1.0",
+  "description": "Brings Claude Code sessions in Herdr back after a reboot or crash, with claude --resume",
+  "author": {
+    "name": "The claude-plugins contributors"
+  },
+  "repository": "https://github.com/ourstudio-se/claude-plugins",
+  "license": "MIT"
+}
